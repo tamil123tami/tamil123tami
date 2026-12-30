@@ -46,14 +46,7 @@
 | [Civic-Connect-Platform](https://github.com/tamil123tami/Civic-Connect-Platform) | Citizen-civic resource connector | JavaScript |
 | [fish-analyzer](https://github.com/tamil123tami/fish-analyzer) | Fish species identification tool | HTML |
 
-## Open Source
 
-**[iloveAgents](https://github.com/AditthyaSS/iloveAgents)** &mdash; AI agents platform &middot; OSIC'26
-
-- Fixed CI pipeline with 720+ consecutive failures &mdash; [PR #2040](https://github.com/AditthyaSS/iloveAgents/pull/2040)
-- Built backup & restore feature with strict security validation and 179 passing tests
-
----
 
 <div align="center">
 
